@@ -2,5 +2,5 @@
 * Characters
 * Places
 * Factions
-* Player Characters
+* [Player Characters](https://github.com/AndreGtz/dnd-shared-campaign/wiki/Player-Characters)
 * Events
