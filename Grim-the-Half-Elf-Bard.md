@@ -1,7 +1,7 @@
 Nació y creció en la ciudad humana de Waterdeep.  
 Padre(elfo): Erlathan Shafaren  
 Madre(humana): Elicia Ygary  
-Sin hermanos.
+Sin hermanos.  
 Sus padres eran carpinteros y vivían humildemente en las afueras de la ciudad.  
 Lord Galmeth de la familia Albar, un noble conocido y temido en Waterdeep por su caracter caprichoso, un día se encuentra con la familia de Grim, Grim con apenas 4 años de edad mancha de lodo las vestimentas de Lord Galmeth; a consecuencia Lord Galmeth intenta abofetear a Grim, pero Erlathan lo detiene. Un día más tarde la casa de la familia Shafaren se incendia y solo Grim sobrevive. 
 
