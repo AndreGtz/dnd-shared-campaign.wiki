@@ -1,0 +1,1 @@
+[Grim el Bardo](https://github.com/AndreGtz/dnd-shared-campaign/wiki/Grim-the-Half-Elf-Bard)
