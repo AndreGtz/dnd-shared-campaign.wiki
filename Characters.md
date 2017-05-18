@@ -1,0 +1,1 @@
+[Agnar Fernriver](https://github.com/AndreGtz/dnd-shared-campaign/wiki/Agnar-%22El-trueno%22-Fernriver)
